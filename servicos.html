@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartStore - Produtos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <style>
+    #compra-ok{background:#22c55e;color:#fff;padding:12px;border-radius:8px;font-weight:600;margin-top:12px}
+    #compra-ok[hidden]{display:none}
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="logo">Smart<span>Store</span></h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Produtos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <h2 class="titulo">Os nossos produtos</h2>
+    <section class="grelha">
+      <article class="cartao">
+        <img src="img/telemovel.svg" alt="Smartphone X1">
+        <h3>Smartphone X1</h3>
+        <p class="preco">12 500 MT</p>
+        <button class="comprar" data-nome="Smartphone X1" data-preco="12500">Adicionar ao carrinho</button>
+      </article>
+      <article class="cartao">
+        <img src="img/auscultadores.svg" alt="Auscultadores Pro">
+        <h3>Auscultadores Pro</h3>
+        <p class="preco">3 200 MT</p>
+        <button class="comprar" data-nome="Auscultadores Pro" data-preco="3200">Adicionar ao carrinho</button>
+      </article>
+      <article class="cartao">
+        <img src="img/portatil.svg" alt="Portátil Air">
+        <h3>Portátil Air</h3>
+        <p class="preco">28 900 MT</p>
+        <button class="comprar" data-nome="Portátil Air" data-preco="28900">Adicionar ao carrinho</button>
+      </article>
+      <article class="cartao">
+        <img src="img/relogio.svg" alt="Relógio Smart">
+        <h3>Relógio Smart</h3>
+        <p class="preco">4 800 MT</p>
+        <button class="comprar" data-nome="Relógio Smart" data-preco="4800">Adicionar ao carrinho</button>
+      </article>
+    </section>
+
+    <section id="carrinho">
+      <h2>Carrinho (<span id="contador">0</span>)</h2>
+      <ul id="itens"></ul>
+      <p>Total: <strong id="total">0</strong> MT</p>
+      <button id="limpar">Esvaziar carrinho</button>
+      <button id="finalizar" class="botao" type="button">Finalizar compra</button>
+      <p id="compra-ok" hidden>&#10003; Compra finalizada com sucesso! Obrigado por comprar na SmartStore.</p>
+    </section>
+
+    <h2 class="titulo">Comparação rápida</h2>
+    <div class="tabela-box">
+      <table>
+        <thead>
+          <tr><th>Produto</th><th>Garantia</th><th>Stock</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Smartphone X1</td><td>12 meses</td><td>15</td></tr>
+          <tr><td>Auscultadores Pro</td><td>6 meses</td><td>40</td></tr>
+          <tr><td>Portátil Air</td><td>24 meses</td><td>8</td></tr>
+          <tr><td>Relógio Smart</td><td>12 meses</td><td>22</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 SmartStore | Tecnologia ao seu alcance | Maputo, Moçambique</p>
+  </footer>
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById('finalizar').addEventListener('click', function () {
+      if (document.getElementById('contador').textContent === '0') return;
+      document.getElementById('limpar').click();
+      document.getElementById('compra-ok').hidden = false;
+    });
+  </script>
+</body>
+</html>

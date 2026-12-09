@@ -1,2 +1,7 @@
-# Machicua_Guilherme_examepdw
-A SmartStore é um site de uma loja de eletrónicos em Maputo, feito com HTML, CSS e JavaScript. Tem 4 páginas: início, sobre nós, produtos com carrinho de compras (incluindo finalização da compra) e contacto com formulário validado.
+# SmartStore
+
+**Nome:** Apelido Nome (substituir pelo seu nome)
+
+**Descrição:** Site de uma loja de produtos eletrónicos (telemóveis, portáteis, áudio e relógios inteligentes), feito com HTML, CSS e JavaScript para o Exame Normal de Programação de Design Web.
+
+**Páginas:** index.html (Início), sobre.html (Sobre nós), servicos.html (Produtos com carrinho de compras), contacto.html (formulário validado e contactos).

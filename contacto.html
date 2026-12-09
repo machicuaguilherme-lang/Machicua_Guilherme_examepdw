@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartStore - Contacto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1 id="logo">Smart<span>Store</span></h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Produtos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <h2 class="titulo">Fale connosco</h2>
+    <section class="contacto">
+      <form id="formulario" action="contacto.html" method="get" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome">
+        <span class="erro"></span>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <span class="erro"></span>
+
+        <label for="telefone">Telefone (9 dígitos)</label>
+        <input type="tel" id="telefone" name="telefone">
+        <span class="erro"></span>
+
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto">
+          <option value="">Escolha...</option>
+          <option>Compra</option>
+          <option>Suporte</option>
+          <option>Garantia</option>
+        </select>
+        <span class="erro"></span>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+        <span class="erro"></span>
+
+        <label><input type="checkbox" id="aceito"> Aceito ser contactado</label>
+        <span class="erro"></span>
+
+        <button type="submit" class="botao">Enviar</button>
+        <p id="sucesso"></p>
+      </form>
+
+      <aside>
+        <h3>Contactos</h3>
+        <p>Endereço: Av. 25 de Setembro, Maputo</p>
+        <p>Telefone: 84 000 0000</p>
+        <p>Email: ola@smartstore.co.mz</p>
+        <p>Horário: Seg-Sáb, 8h-18h</p>
+      </aside>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 SmartStore | Tecnologia ao seu alcance | Maputo, Moçambique</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

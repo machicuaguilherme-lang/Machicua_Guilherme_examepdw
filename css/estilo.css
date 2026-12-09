@@ -1,0 +1,92 @@
+/* Cores do site */
+:root {
+  --tinta: #101828;     /* texto e rodapé */
+  --indigo: #4f46e5;    /* cor principal */
+  --coral: #ff6b57;     /* botões */
+  --fundo: #f6f7fb;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: "Sora", Arial, sans-serif; background: var(--fundo); color: var(--tinta); line-height: 1.6; }
+main { max-width: 1050px; margin: 0 auto; padding: 24px 20px; }
+
+/* Cabeçalho fixo com Flexbox */
+header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); padding: 14px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; box-shadow: 0 1px 12px rgba(16,24,40,.08); }
+#logo { font-weight: 800; font-size: 24px; }
+#logo span { color: var(--indigo); }
+nav a { color: var(--tinta); text-decoration: none; font-weight: 600; margin-left: 8px; padding: 8px 16px; border-radius: 999px; }
+nav a:hover { background: var(--indigo); color: #fff; }
+
+/* Hero com Flexbox */
+.hero { display: flex; align-items: center; gap: 30px; background: linear-gradient(135deg, #1e1b4b, var(--indigo)); color: #fff; padding: 50px 45px; border-radius: 28px; margin: 10px 0 40px; }
+.hero-texto { flex: 1; }
+.hero h2 { font-size: 40px; line-height: 1.15; font-weight: 800; }
+.hero p { margin: 16px 0 26px; opacity: .85; }
+.hero img { width: 42%; border-radius: 22px; transform: rotate(3deg); box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+
+.botao, button { background: var(--coral); color: #fff; border: none; padding: 12px 26px; border-radius: 999px; font-family: inherit; font-weight: 600; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-block; }
+.botao:hover, button:hover { background: #e8503c; }
+
+.titulo { margin: 40px 0 20px; font-size: 26px; font-weight: 800; }
+
+/* Grelha de produtos com Grid */
+.grelha { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.cartao { background: #fff; border-radius: 22px; padding: 12px 12px 20px; box-shadow: 0 4px 18px rgba(16,24,40,.07); transition: transform .2s; }
+.cartao:hover { transform: translateY(-8px); box-shadow: 0 14px 30px rgba(79,70,229,.2); }
+.cartao img { width: 100%; border-radius: 14px; margin-bottom: 12px; }
+.cartao h3, .cartao p { padding: 0 8px; }
+.cartao p { font-size: 14px; color: #667085; }
+.cartao .preco { color: var(--indigo); font-size: 20px; font-weight: 800; margin: 4px 0 12px; }
+.cartao button { margin: 0 8px; }
+
+.vantagens { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.vantagens li { background: #fff; border-left: 5px solid var(--coral); border-radius: 14px; padding: 18px 20px; font-weight: 600; box-shadow: 0 4px 18px rgba(16,24,40,.06); }
+
+/* Sobre */
+.sobre { display: flex; gap: 40px; align-items: center; background: #fff; padding: 30px; border-radius: 24px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
+.sobre div { flex: 1; }
+.sobre h3 { margin: 18px 0 8px; }
+.sobre ul { margin-left: 22px; }
+.sobre img { width: 42%; border-radius: 20px; }
+
+/* Carrinho */
+#carrinho { background: #fff; border: 2px solid var(--indigo); border-radius: 22px; padding: 24px; margin-top: 40px; }
+#itens { margin: 12px 0 12px 22px; }
+#total { color: var(--coral); font-size: 22px; }
+
+/* Tabela */
+.tabela-box { overflow-x: auto; border-radius: 18px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th { background: var(--indigo); color: #fff; }
+th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid #eef0f6; }
+tbody tr:hover { background: #eef2ff; }
+
+/* Formulário */
+.contacto { display: grid; grid-template-columns: 2fr 1fr; gap: 28px; }
+form { background: #fff; padding: 28px; border-radius: 24px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
+label { display: block; margin-top: 14px; font-weight: 600; font-size: 14px; }
+input[type="text"], input[type="email"], input[type="tel"], select, textarea { width: 100%; padding: 11px 14px; border: 1.5px solid #d0d5dd; border-radius: 12px; font-family: inherit; margin-top: 4px; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--indigo); }
+.erro { color: #d92d20; font-size: 13px; display: block; min-height: 4px; }
+.invalido { border-color: #d92d20 !important; }
+form .botao { margin-top: 18px; }
+#sucesso { color: #067647; font-weight: 600; margin-top: 12px; }
+aside { background: linear-gradient(160deg, #1e1b4b, var(--indigo)); color: #fff; padding: 28px; border-radius: 24px; }
+aside p { margin-top: 10px; font-size: 14px; }
+
+footer { background: var(--tinta); color: #cbd5e1; text-align: center; padding: 22px; margin-top: 50px; font-size: 14px; }
+
+/* Telemóvel */
+@media (max-width: 700px) {
+  header { padding: 12px 16px; flex-direction: column; gap: 8px; }
+  nav a { margin: 0 2px; padding: 6px 10px; font-size: 14px; }
+  .hero, .sobre { flex-direction: column; padding: 28px 22px; }
+  .hero h2 { font-size: 30px; }
+  .hero img, .sobre img { width: 100%; transform: none; }
+  .contacto { grid-template-columns: 1fr; }
+}
+
+/* Ajustes finais */
+.cartao button { padding: 12px 8px; font-size: 14px; width: calc(100% - 16px); }
+#limpar { margin-top: 14px; }
